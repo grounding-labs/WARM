@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-labelledby="t_rs_light d_rs_light">
+<title id="t_rs_light">WARM Benchmark and Mechanism Results</title>
+<desc id="d_rs_light">Four-panel quantitative comparison: (a) Real-robot 63/80 successes across four tasks; (b) RMBench 9-task radar with 86.6% mean; (c) LIBERO Overall vs Long scatter with 99.3% mean; (d) Bank expansion (+2.5 vs -7.0 pp) and component ablation (87.5%).</desc>
+<defs>
+  <linearGradient id="bg_rs_light" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FCFBF9"/>
+    <stop offset="100%" stop-color="#F4F0FA"/>
+  </linearGradient>
+  <linearGradient id="purpleGrad_rs_light" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#F1ECFA"/>
+    <stop offset="100%" stop-color="#FFFFFF"/>
+  </linearGradient>
+  <linearGradient id="gateGrad_rs_light" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#68A1C2"/>
+    <stop offset="50%" stop-color="#D45D7E"/>
+    <stop offset="100%" stop-color="#E99758"/>
+  </linearGradient>
+  <linearGradient id="purpleBar_rs_light" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8D6EC4"/>
+    <stop offset="100%" stop-color="#6A48A0"/>
+  </linearGradient>
+  <filter id="cardShadow_rs_light" x="-12%" y="-12%" width="124%" height="132%">
+    <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1D2B38" flood-opacity="0.10"/>
+  </filter>
+  <filter id="softShadow_rs_light" x="-12%" y="-12%" width="124%" height="132%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1D2B38" flood-opacity="0.07"/>
+  </filter>
+  <pattern id="dotGrid_rs_light" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.15" fill="#E4E9EE" opacity="0.7"/>
+  </pattern>
+  <marker id="arrPurple_rs_light" viewBox="0 0 12 12" refX="9.5" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.2 6 Z" fill="#6A48A0"/></marker><marker id="arrBlue_rs_light" viewBox="0 0 12 12" refX="9.5" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.2 6 Z" fill="#3F7698"/></marker><marker id="arrMint_rs_light" viewBox="0 0 12 12" refX="9.5" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.2 6 Z" fill="#298366"/></marker><marker id="arrOrange_rs_light" viewBox="0 0 12 12" refX="9.5" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.2 6 Z" fill="#D4722C"/></marker><marker id="arrCoral_rs_light" viewBox="0 0 12 12" refX="9.5" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.2 6 Z" fill="#B83B5E"/></marker><marker id="arrMuted_rs_light" viewBox="0 0 12 12" refX="9.5" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 1 1.5 L 10.5 6 L 1 10.5 L 3.2 6 Z" fill="#506475"/></marker>
+</defs>
+<rect x="2" y="2" width="1276" height="676" rx="24" fill="url(#bg_rs_light)" stroke="#DFDAEC" stroke-width="2"/>
+<rect x="2" y="2" width="1276" height="676" rx="24" fill="url(#dotGrid_rs_light)" opacity="0.32"/>
+<g filter="url(#cardShadow_rs_light)"><rect x="20.0" y="18.0" width="612.0" height="324.0" rx="21.0" fill="none" stroke="#6A48A0" stroke-width="1.6" stroke-dasharray="9 5" opacity="0.55"/><rect x="24.0" y="22.0" width="604.0" height="316.0" rx="18.0" fill="#FFFFFF" stroke="#6A48A0" stroke-width="2.8"/></g>
+<text x="46.0" y="52.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="23.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">(a) Real Robot</text>
+<text x="212.0" y="52.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">4 tasks · 20 trials each</text>
+<rect x="450" y="34" width="158" height="36" rx="18" fill="#F1ECFA" stroke="#6A48A0" stroke-width="1.8"/>
+<text x="529.0" y="52.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.0px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">WARM  63 / 80</text>
+<rect x="40" y="198" width="572" height="106" rx="12" fill="#F1ECFA" opacity="0.68"/>
+<rect x="48" y="78" width="16" height="12" rx="3" fill="#6A48A0"/>
+<text x="72.0" y="84.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">WARM (63/80)</text>
+<rect x="230" y="78" width="16" height="12" rx="3" fill="#B83B5E"/>
+<text x="254.0" y="84.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">π₀.₅ (44/80)</text>
+<rect x="386" y="78" width="16" height="12" rx="3" fill="#3F7698"/>
+<text x="410.0" y="84.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Fast-WAM (40/80)</text>
+<text x="48.0" y="131.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Banana to Box</text>
+<rect x="212" y="116" width="340" height="10" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="116" width="289.0" height="10" rx="3.5" fill="#6A48A0"/>
+<text x="566.0" y="123.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">17/20</text>
+<rect x="212" y="129" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="129" width="238.0" height="7" rx="3.5" fill="#D45D7E"/>
+<text x="566.0" y="140.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">14 / 13</text>
+<rect x="212" y="139" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="139" width="221.0" height="7" rx="3.5" fill="#68A1C2"/>
+<text x="48.0" y="179.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Duck to Box</text>
+<rect x="212" y="164" width="340" height="10" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="164" width="272.0" height="10" rx="3.5" fill="#6A48A0"/>
+<text x="566.0" y="171.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">16/20</text>
+<rect x="212" y="177" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="177" width="221.0" height="7" rx="3.5" fill="#D45D7E"/>
+<text x="566.0" y="188.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">13 / 12</text>
+<rect x="212" y="187" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="187" width="204.0" height="7" rx="3.5" fill="#68A1C2"/>
+<text x="48.0" y="231.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Return to Plate ★</text>
+<rect x="212" y="216" width="340" height="10" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="216" width="255.0" height="10" rx="3.5" fill="#6A48A0"/>
+<text x="566.0" y="223.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">15/20</text>
+<rect x="212" y="229" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="229" width="136.0" height="7" rx="3.5" fill="#D45D7E"/>
+<text x="566.0" y="240.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">8 / 7</text>
+<rect x="212" y="239" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="239" width="119.0" height="7" rx="3.5" fill="#68A1C2"/>
+<text x="48.0" y="281.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Same-Order ★</text>
+<rect x="212" y="266" width="340" height="10" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="266" width="255.0" height="10" rx="3.5" fill="#6A48A0"/>
+<text x="566.0" y="273.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">15/20</text>
+<rect x="212" y="279" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="279" width="153.0" height="7" rx="3.5" fill="#D45D7E"/>
+<text x="566.0" y="290.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">9 / 8</text>
+<rect x="212" y="289" width="340" height="7" rx="3.5" fill="#E5EBF0"/>
+<rect x="212" y="289" width="136.0" height="7" rx="3.5" fill="#68A1C2"/>
+<text x="48.0" y="320.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">★ Memory tasks: WARM 30/40 vs π₀.₅ 17/40 &amp; Fast-WAM 15/40</text>
+<g filter="url(#cardShadow_rs_light)"><rect x="655.3" y="28.0" width="604.0" height="316.0" rx="18.0" fill="#BEE3D5" stroke="#8ECCB7" stroke-width="1.4" opacity="0.95"/><rect x="652.0" y="22.0" width="604.0" height="316.0" rx="18.0" fill="#FFFFFF" stroke="#8ECCB7" stroke-width="2.0"/></g>
+<text x="674.0" y="52.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="23.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">(b) RMBench</text>
+<text x="818.0" y="52.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">9 tasks · 900 rollouts</text>
+<rect x="1084" y="34" width="152" height="36" rx="18" fill="#E6F5EF" stroke="#298366" stroke-width="1.8"/>
+<text x="1160.0" y="52.0" fill="#298366" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.0px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">WARM  86.6%</text>
+<polygon points="854.0,189.0 867.5,193.9 874.7,206.4 872.2,220.5 861.2,229.7 846.8,229.7 835.8,220.5 833.3,206.4 840.5,193.9" fill="none" stroke="#E4E9EE" stroke-width="1.1"/>
+<polygon points="854.0,168.0 881.0,177.8 895.4,202.7 890.4,231.0 868.4,249.5 839.6,249.5 817.6,231.0 812.6,202.7 827.0,177.8" fill="none" stroke="#E4E9EE" stroke-width="1.1"/>
+<polygon points="854.0,147.0 894.5,161.7 916.0,199.1 908.6,241.5 875.5,269.2 832.5,269.2 799.4,241.5 792.0,199.1 813.5,161.7" fill="none" stroke="#E4E9EE" stroke-width="1.1"/>
+<polygon points="854.0,126.0 908.0,145.7 936.7,195.4 926.7,252.0 882.7,288.9 825.3,288.9 781.3,252.0 771.3,195.4 800.0,145.7" fill="none" stroke="#E4E9EE" stroke-width="1.5"/>
+<line x1="854" y1="210" x2="854.0" y2="126.0" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="854.0" y="102.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">Swap B.</text>
+<line x1="854" y1="210" x2="908.0" y2="145.7" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="918.8" y="130.3" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Swap T</text>
+<line x1="854" y1="210" x2="936.7" y2="195.4" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="954.4" y="191.9" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Battery*</text>
+<line x1="854" y1="210" x2="926.7" y2="252.0" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="942.1" y="262.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Rank</text>
+<line x1="854" y1="210" x2="882.7" y2="288.9" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="887.6" y="307.7" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Cover</text>
+<line x1="854" y1="210" x2="825.3" y2="288.9" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="820.4" y="307.7" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">Press</text>
+<line x1="854" y1="210" x2="781.3" y2="252.0" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="765.9" y="262.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">Pick Up</text>
+<line x1="854" y1="210" x2="771.3" y2="195.4" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="753.6" y="191.9" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">Rearrange</text>
+<line x1="854" y1="210" x2="800.0" y2="145.7" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="789.2" y="130.3" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">Put Back</text>
+<polygon points="854.0,129.4 906.4,147.6 893.7,203.0 917.3,246.5 870.1,254.2 844.2,236.8 844.5,215.5 772.1,195.6 801.1,146.9" fill="none" stroke="#E99758" stroke-width="2.2" stroke-dasharray="5 3"/>
+<polygon points="854.0,126.0 904.8,149.5 887.9,204.0 926.7,252.0 882.2,287.4 829.0,278.7 834.4,221.3 771.3,195.4 800.0,145.7" fill="#298366" fill-opacity="0.10" stroke="#298366" stroke-width="2.4"/>
+<polygon points="854.0,126.0 906.4,147.6 907.8,200.5 926.7,252.0 881.6,285.8 828.7,279.5 830.0,223.9 771.3,195.4 800.0,145.7" fill="#6A48A0" fill-opacity="0.22" stroke="#6A48A0" stroke-width="3.2"/>
+<circle cx="854.0" cy="126.0" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="906.4" cy="147.6" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="907.8" cy="200.5" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="926.7" cy="252.0" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="881.6" cy="285.8" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="828.7" cy="279.5" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="830.0" cy="223.9" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="771.3" cy="195.4" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="800.0" cy="145.7" r="4.2" fill="#6A48A0" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1030" y="92" width="208" height="106" rx="12" fill="#F7F5FC" stroke="#D7E0E8" stroke-width="1.5"/>
+<circle cx="1048" cy="117" r="5.5" fill="#6A48A0"/>
+<text x="1062.0" y="117.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">WARM</text>
+<text x="1224.0" y="117.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">86.6%</text>
+<circle cx="1048" cy="145" r="5.5" fill="#298366"/>
+<text x="1062.0" y="145.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">MemoryWAM</text>
+<text x="1224.0" y="145.0" fill="#298366" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">83.0%</text>
+<circle cx="1048" cy="173" r="5.5" fill="#D4722C"/>
+<text x="1062.0" y="173.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">DIM-WAM</text>
+<text x="1224.0" y="173.0" fill="#D4722C" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">69.8%</text>
+<g><rect x="1032.2" y="218.0" width="208.0" height="102.0" rx="12.0" fill="#D7C6F0" stroke="#6A48A0" stroke-width="1.2" opacity="0.95"/><rect x="1030.0" y="214.0" width="208.0" height="102.0" rx="12.0" fill="#F1ECFA" stroke="#6A48A0" stroke-width="1.8"/></g>
+<text x="1046.0" y="237.0" fill="#6A48A0" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">*Battery Try</text>
+<text x="1046.0" y="266.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="22.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">65% vs 41%</text>
+<text x="1046.0" y="295.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">+24 pp vs MemoryWAM</text>
+<g filter="url(#cardShadow_rs_light)"><rect x="27.3" y="364.0" width="604.0" height="300.0" rx="18.0" fill="#C3DDEB" stroke="#9AC3DC" stroke-width="1.4" opacity="0.95"/><rect x="24.0" y="358.0" width="604.0" height="300.0" rx="18.0" fill="#FFFFFF" stroke="#9AC3DC" stroke-width="2.0"/></g>
+<text x="46.0" y="388.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="23.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">(c) LIBERO</text>
+<text x="176.0" y="388.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="400" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">40 tasks · 2,000 rollouts</text>
+<rect x="456" y="370" width="152" height="36" rx="18" fill="#EBF4F9" stroke="#3F7698" stroke-width="1.8"/>
+<text x="532.0" y="388.0" fill="#3F7698" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="18.0px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">WARM  99.3%</text>
+<line x1="102" y1="554.5" x2="598" y2="554.5" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="92.0" y="554.5" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">92%</text>
+<line x1="102" y1="509.3" x2="598" y2="509.3" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="92.0" y="509.3" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">95%</text>
+<line x1="102" y1="464.2" x2="598" y2="464.2" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="92.0" y="464.2" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">98%</text>
+<line x1="102" y1="434.0" x2="598" y2="434.0" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="92.0" y="434.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">100%</text>
+<line x1="179.5" y1="422" x2="179.5" y2="562" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="179.5" y="578.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">97%</text>
+<line x1="334.5" y1="422" x2="334.5" y2="562" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="334.5" y="578.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">98%</text>
+<line x1="489.5" y1="422" x2="489.5" y2="562" stroke="#E4E9EE" stroke-width="1.2"/>
+<text x="489.5" y="578.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">99%</text>
+<line x1="102" y1="422" x2="102" y2="562" stroke="#506475" stroke-width="1.8"/>
+<line x1="102" y1="562" x2="598" y2="562" stroke="#506475" stroke-width="1.8"/>
+<text x="350.0" y="598.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">Overall Success (%)</text>
+<text x="48" y="492.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.5px" font-weight="700" text-anchor="middle" transform="rotate(-90 48 492.0)">Long (%)</text>
+<circle cx="164.0" cy="548.5" r="6.2" fill="#B83B5E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="178.0" y="548.5" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">π₀.₅</text>
+<circle cx="272.5" cy="506.3" r="6.2" fill="#3F7698" stroke="#FFFFFF" stroke-width="2"/>
+<text x="258.5" y="502.3" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">Fast-WAM</text>
+<circle cx="288.0" cy="516.8" r="6.2" fill="#68A1C2" stroke="#FFFFFF" stroke-width="2"/>
+<text x="302.0" y="526.8" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">HiMem-WAM</text>
+<circle cx="288.0" cy="470.2" r="6.2" fill="#D4722C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="274.0" y="468.2" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">Motus</text>
+<circle cx="412.0" cy="456.6" r="6.2" fill="#298366" stroke="#FFFFFF" stroke-width="2"/>
+<text x="398.0" y="454.6" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">LingBot-VA</text>
+<circle cx="427.5" cy="470.2" r="6.2" fill="#E99758" stroke="#FFFFFF" stroke-width="2"/>
+<text x="441.5" y="480.2" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">WLA-0</text>
+<circle cx="536.0" cy="452.1" r="16" fill="#6A48A0" opacity="0.22"/>
+<circle cx="536.0" cy="452.1" r="8.5" fill="#6A48A0" stroke="#FFFFFF" stroke-width="2.6"/>
+<text x="548.0" y="432.1" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">WARM (99.3, 98.8)</text>
+<rect x="46" y="620" width="560" height="28" rx="9" fill="#F1ECFA"/>
+<text x="326.0" y="634.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">Spatial 99.2%  ·  Object 100.0%  ·  Goal 99.2%  ·  Long 98.8%</text>
+<g filter="url(#cardShadow_rs_light)"><rect x="655.3" y="364.0" width="604.0" height="300.0" rx="18.0" fill="#F5D4B6" stroke="#EAB68A" stroke-width="1.4" opacity="0.95"/><rect x="652.0" y="358.0" width="604.0" height="300.0" rx="18.0" fill="#FFFFFF" stroke="#EAB68A" stroke-width="2.0"/></g>
+<text x="674.0" y="388.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="23.0px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">(d) Bank Scaling &amp; Ablation</text>
+<text x="1234.0" y="388.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="400" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">200 paired starts</text>
+<line x1="974" y1="414" x2="974" y2="640" stroke="#E4E9EE" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="676.0" y="426.0" fill="#1D2B38" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Bank Expansion (Fig. 3a)</text>
+<circle cx="684" cy="454" r="5.5" fill="#6A48A0"/>
+<text x="696.0" y="454.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Base</text>
+<circle cx="758" cy="454" r="5.5" fill="#D4722C"/>
+<text x="770.0" y="454.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="600" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Expanded</text>
+<line x1="704.5" y1="474" x2="704.5" y2="606" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="704.5" y="622.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">70%</text>
+<line x1="817.0" y1="474" x2="817.0" y2="606" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="817.0" y="622.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">80%</text>
+<line x1="929.5" y1="474" x2="929.5" y2="606" stroke="#E4E9EE" stroke-width="1.1"/>
+<text x="929.5" y="622.0" fill="#506475" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.0px" font-weight="400" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">90%</text>
+<text x="682.0" y="484.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">WARM</text>
+<text x="952.0" y="484.0" fill="#298366" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">+2.5 pp ↑</text>
+<line x1="682" y1="506" x2="952" y2="506" stroke="#E5EBF0" stroke-width="5" stroke-linecap="round"/>
+<line x1="873.2" y1="506" x2="901.4" y2="506" stroke="#298366" stroke-width="5"/>
+<circle cx="873.2" cy="506" r="7.5" fill="#6A48A0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="901.4" cy="506" r="7.5" fill="#D4722C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="863.2" y="526.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">85.0</text>
+<text x="909.4" y="526.0" fill="#D4722C" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">87.5</text>
+<text x="682.0" y="556.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">ReCAP</text>
+<text x="952.0" y="556.0" fill="#B83B5E" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.0px" font-weight="700" font-style="normal" text-anchor="end" dominant-baseline="central" letter-spacing="0">−7.0 pp ↓</text>
+<line x1="682" y1="578" x2="952" y2="578" stroke="#E5EBF0" stroke-width="5" stroke-linecap="round"/>
+<line x1="822.6" y1="578" x2="743.9" y2="578" stroke="#B83B5E" stroke-width="5"/>
+<circle cx="822.6" cy="578" r="7.5" fill="#6A48A0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="743.9" cy="578" r="7.5" fill="#D4722C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="743.9" y="598.0" fill="#D4722C" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">73.5</text>
+<text x="822.6" y="598.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">80.5</text>
+<text x="996.0" y="426.0" fill="#1D2B38" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="start" dominant-baseline="central" letter-spacing="0">Ablation (Table 3)</text>
+<line x1="996" y1="586" x2="1236" y2="586" stroke="#506475" stroke-width="1.6"/>
+<rect x="1015" y="523.3" width="54" height="58.7" rx="8" fill="#C3DDEB" opacity="0.9"/>
+<rect x="1010" y="527.3" width="54" height="58.7" rx="8" fill="#467FA2"/>
+<text x="1037.0" y="511.3" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">78.0%</text>
+<text x="1037.0" y="556.6" fill="#FFFFFF" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="16.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">156</text>
+<text x="1037.0" y="604.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">Visual-R</text>
+<rect x="1097" y="509.7" width="54" height="72.3" rx="8" fill="#BEE3D5" opacity="0.9"/>
+<rect x="1092" y="513.7" width="54" height="72.3" rx="8" fill="#2E8A6C"/>
+<text x="1119.0" y="497.7" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">81.0%</text>
+<text x="1119.0" y="549.9" fill="#FFFFFF" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="16.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">162</text>
+<text x="1119.0" y="604.0" fill="#1D2B38" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="600" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">Static-R</text>
+<rect x="1179" y="480.3" width="54" height="101.7" rx="8" fill="#D7C6F0" opacity="0.9"/>
+<rect x="1174" y="484.3" width="54" height="101.7" rx="8" fill="#6A48A0"/>
+<text x="1201.0" y="468.3" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="17.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">87.5%</text>
+<text x="1201.0" y="535.2" fill="#FFFFFF" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="16.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">175</text>
+<text x="1201.0" y="604.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="16.0px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">WARM</text>
+<rect x="996" y="620" width="240" height="28" rx="9" fill="#F1ECFA"/>
+<text x="1116.0" y="634.0" fill="#6A48A0" font-family="'Times New Roman', Times, 'Liberation Serif', Georgia, serif" font-size="15.5px" font-weight="700" font-style="normal" text-anchor="middle" dominant-baseline="central" letter-spacing="0">+9.5 pp over Visual-R (175/200)</text>
+</svg>

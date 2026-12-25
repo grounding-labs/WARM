@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the WARM paper and project page."
+title: "Learning Which Experiences to Reuse in World Action Models"
+type: software
+version: "0.1.0"
+date-released: 2026-12-25
+license: MIT
+url: https://grounding-labs.github.io/warm-project/
+repository-code: https://github.com/grounding-labs/WARM
+keywords:
+  - robot learning
+  - world action models
+  - episodic memory
+  - consequence-aware retrieval
+authors:
+  - family-names: Li
+    given-names: Wenzhan
+    affiliation:
+      - Sun Yat-sen University
+      - Shenzhen Loop Area Institute
+  - family-names: Zuo
+    given-names: Haomin
+    affiliation:
+      - Sun Yat-sen University
+  - family-names: Zheng
+    given-names: Zijie
+    affiliation:
+      - Yuling Technology
+  - family-names: Liang
+    given-names: Zijian
+    affiliation:
+      - Yuling Technology
+      - Tsinghua University
+  - family-names: Tan
+    given-names: Zhanhong
+    affiliation:
+      - Tsinghua University
+  - family-names: Chen
+    given-names: Yujie
+    affiliation:
+      - ETH Zurich
+  - family-names: Zhang
+    given-names: Ruimao
+    affiliation:
+      - Sun Yat-sen University
+  - family-names: Guo
+    given-names: Yulan
+    affiliation:
+      - Sun Yat-sen University
